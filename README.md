@@ -1,78 +1,35 @@
-# Hello, I'm Yabs 👋
+# Yabs Mullo — Senior Software Engineer
 
-Welcome to my GitHub profile! I'm a passionate software developer with expertise in web development, Android applications, and desktop applications. I thrive on creating innovative solutions and pushing the boundaries of technology.
+Senior Software Engineer with 5 years of experience building and operating business systems, based in Doha, Qatar and open to relocation. I work mainly with **Java and Spring Boot** on the backend, **React and TypeScript** on the frontend, and **Microsoft Azure** for cloud services.
 
-## 🚀 What I Do
+## Flagship work
 
-- **Web Development:** Building responsive and dynamic web applications using modern frontend and backend technologies. Proficient in HTML, CSS, JavaScript, and frameworks like React and Node.js.
+### Job Card Register — Medgulf fleet system
 
-- **Android Applications:** Developing feature-rich Android applications with a focus on user experience and performance. Experienced with Kotlin and Java, along with Android Studio.
+I built and administer the [Job Card Register](https://job-card-register.onrender.com), a live digital register for Medgulf's fleet and workshop operations. It supports roughly **2,000 fleet assets** and **22,144 job cards**, replacing paper-based tracking with searchable records, service history, and reporting for day-to-day workshop decisions. The source repository is private; the live system is linked above.
 
-- **Desktop Applications:** Crafting desktop applications that provide seamless user experiences across platforms. Skilled in languages like Java and frameworks like Electron.
+## Core stack
 
-## 💼 Skills
+- **Backend:** Java, Spring Boot, REST APIs, NestJS, Node.js
+- **Frontend:** React, TypeScript, JavaScript
+- **Cloud & data:** Microsoft Azure, SQL, PostgreSQL, MongoDB
+- **Practices:** system design, API design, transactional outbox and saga patterns, multi-tenancy, testing, Git/GitHub
 
-- **Languages:**
-  
-JavaScript ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-TypeScript ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-HTML ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)
-CSS ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
-Java ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-Kotlin ![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
-Python ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-  
-- **Web Technologies:**
-  
- React ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)
- Node.js ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
- Express.js ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
- RESTful APIs ![RESTful APIs](https://img.shields.io/badge/-RESTful%20APIs-005571?style=flat)
- MongoDB ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
- SQL ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+## Selected open-source work
 
-- **Android Development:**
-  
- Android Studio ![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
- Kotlin ![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
- Java ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
- SQLite ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+- [spring-pageable-response](https://github.com/buya25/spring-pageable-response) — a Spring Boot library that standardizes paginated API responses.
+- [nestjs-transactional-outbox](https://github.com/buya25/nestjs-transactional-outbox) — a TypeScript/NestJS implementation of the transactional outbox pattern for reliable event publishing.
+- [nestjs-saga](https://github.com/buya25/nestjs-saga) — saga orchestration for distributed transactions in NestJS.
+- [nestjs-tenant-context](https://github.com/buya25/nestjs-tenant-context) — resolves and injects multi-tenant context from JWT claims or HTTP headers in NestJS applications.
+- [lessons](https://github.com/buya25/lessons) — free beginner programming lessons covering SQL, Python, React, Node.js, PHP, and Java.
 
-- **Desktop Development:**
-  
- JavaFX ![JavaFX](https://img.shields.io/badge/-JavaFX-007396?style=flat&logo=java&logoColor=white)
- Electron ![Electron](https://img.shields.io/badge/-Electron-47848F?style=flat&logo=electron&logoColor=white)
- PyQt ![PyQt](https://img.shields.io/badge/-PyQt-41CD52?style=flat&logo=python&logoColor=white)
+## Professional development
 
-- **Version Control:** Git, GitHub.
+- **Google Project Management** — completed 3 of 7 courses toward the certificate: *Foundations of Project Management*, *Project Initiation: Starting a Successful Project*, and *Project Planning: Putting It All Together*.
 
+## Connect
 
+- LinkedIn: [linkedin.com/in/yabs-mullo](https://www.linkedin.com/in/yabs-mullo)
+- Live system: [job-card-register.onrender.com](https://job-card-register.onrender.com)
 
-## 🌟 Achievements
-
-- Developed and deployed AgrimetricX Pro.
-  
-- Contributed to open-source projects.
-
-## 📫 Connect With Me
-  
-- [Portfolio Website](https://www.lizyaver.com/)
-
-Feel free to explore my repositories to see some of my work! If you have any questions or collaboration opportunities, don't hesitate to reach out.
-
-Let's build something amazing together! 💻✨
-
-<!--
-**buya25/buya25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to senior software engineering roles and relocation opportunities.
